@@ -1,0 +1,17 @@
+{
+  "name": "hangoutguard-v2025",
+  "version": "2.0.0",
+  "description": "HangoutGuard v2025 - Advanced Discord moderation + 6-level raid defense",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "author": "Generated",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.11.0",
+    "better-sqlite3": "^8.0.0",
+    "ms": "^2.1.3"
+  }
+}
